@@ -10,5 +10,19 @@
   "mace_relaxed": {
     "structures": 9065,
     "sha256": "ab0d86bd87ff962cf91f953f8d57420dc88c9e8da1d27271638ef9e92420f512"
+  },
+  "mace_finetuned": {
+    "structures": 10098,
+    "sha256": "4f5e175814b614e0b698c231fd8937e29aba1ba1c8c3e3820ee31bea0e71b74e",
+    "round_counts": {
+      "0": 6875,
+      "1": 1147,
+      "2": 1045,
+      "3": 1031
+    },
+    "model": "MACE-MH-1-derived e100 three-model ensemble + pairwise PBE-D3(BJ)",
+    "target": "PBE+XDM",
+    "force_threshold_eV_A": 0.03,
+    "bulk_spacing_A": 3.331171636877
   }
 }
