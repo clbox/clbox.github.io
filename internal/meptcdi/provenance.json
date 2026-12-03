@@ -12,8 +12,8 @@
     "sha256": "ab0d86bd87ff962cf91f953f8d57420dc88c9e8da1d27271638ef9e92420f512"
   },
   "mace_finetuned": {
-    "structures": 13218,
-    "sha256": "9d8cde30912dd24154608a07f5088523ce79939e1dff7ef3ff77c79606ba100e",
+    "structures": 13992,
+    "sha256": "869eda7df1565ffca4a29a0844e802987c80bf59458eb1d0e5c23cf627ce4469",
     "round_counts": {
       "0": 6875,
       "1": 1147,
@@ -22,7 +22,8 @@
       "4": 760,
       "5": 811,
       "6": 776,
-      "7": 773
+      "7": 773,
+      "8": 774
     },
     "model": "MACE-MH-1-derived e100 three-model ensemble + pairwise PBE-D3(BJ)",
     "target": "PBE+XDM",
